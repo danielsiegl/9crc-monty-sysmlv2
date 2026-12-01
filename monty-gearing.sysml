@@ -47,7 +47,7 @@ package rock{
             attribute :>> toothCount = 15;
         }
         part :>> outputGear {
-            attribute :>> toothCount = 45
+            attribute :>> toothCount = 45;
         }
     }
     attribute transmissionRatio : $::ScalarValues::Real = primaryTransmissionStage.gearRatio * secondaryTransmissionStage.gearRatio * thirdTransmissionStage.gearRatio;
