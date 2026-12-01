@@ -47,7 +47,7 @@ package rock{
             attribute :>> toothCount = 15;
         }
         part :>> outputGear {
-            attribute :>> toothCount = 46;
+            attribute :>> toothCount = 48;
         }
     }
     attribute transmissionRatio : $::ScalarValues::Real = primaryTransmissionStage.gearRatio * secondaryTransmissionStage.gearRatio * thirdTransmissionStage.gearRatio;
@@ -56,7 +56,7 @@ package rock{
   part portaKnuckle{
    attribute side;
    part transmissionStage : TransmissionStage{
-    attribute :>> inputGear.toothCount = 18;
+    attribute :>> inputGear.toothCount = 17;
     attribute :>> outputGear.toothCount = 22;
    }
   }
