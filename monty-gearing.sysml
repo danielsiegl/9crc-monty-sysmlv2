@@ -56,8 +56,8 @@ package rock{
   part portaKnuckle{
    attribute side;
    part transmissionStage : TransmissionStage{
-    attribute :>> inputGear.toothCount = 15;
-    attribute :>> outputGear.toothCount = 37;
+    attribute :>> inputGear.toothCount = 18;
+    attribute :>> outputGear.toothCount = 22;
    }
   }
   part leftportaKnuckle :> portaKnuckle{
