@@ -21,6 +21,7 @@ package rock{
  }
  part def Gear{
     attribute toothCount;
+    attribute pitchDiameter : ScalarValues::String = "48DP";
  }
  part def AxleAssembly  {
   attribute overallRatio : Real = transmission.transmissionRatio * portaKnuckle.transmissionStage.gearRatio;
